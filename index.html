@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+  
+    <!--the lottie file-->
+    <script src = "https://unpkg.com/@lottiefiles/dotlottie-wc@0.7.1/dist/dotlottie-wc.js" 
+    type = "module"> </script>
+
+    <!--the stylesheet-->
+    <link rel = "stylesheet" href = "style.css">
+</head>
+
+
+<body>
+
+    <h1> Knock </h1>
+    <!-- the punchline behind the door-->
+    <p class = "door-text"> Elf me wrap this present! </p>
+
+    <!-- set up the animation-->
+    <div class = "door-container">
+        <dotlottie-wc
+            id = "door-lottie"
+            src = "./prototype-animation-2.json"
+            speed = "1"
+            autoplay
+            loop>
+        </dotlottie-wc>
+    </div>
+
+    <!--the rotating text for the knock knock joke + script to switch text-->
+    <div id = "rotating-text"> </div>
+    <script src = "script.js"> </script>
+</body>
+
+</html>
+
+<!--idk why the bow on the wreath is shaped like that bc it looked normal when i exported it-->
+<!--so sorry for how wonky it looks but if i have to deal with lottie one more time im gonna lose it-->
+<!--typical coding experience am i right-->
